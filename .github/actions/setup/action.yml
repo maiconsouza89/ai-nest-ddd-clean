@@ -16,7 +16,7 @@ runs:
     # Sem cache: npm. O ~/.npm só serviria quando o node_modules não vem do cache, e restaurá-lo em
     # todo job custaria mais do que o download que ele poupa numa troca de lockfile.
     - id: node
-      uses: actions/setup-node@v7.1.0
+      uses: actions/setup-node@v7.2.0
       with:
         node-version: ${{ inputs.node-version }}
         node-version-file: ${{ inputs.node-version-file }}
